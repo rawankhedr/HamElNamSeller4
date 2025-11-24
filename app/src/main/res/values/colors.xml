@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Color Palette (Green Theme) -->
+    <color name="primary">#2C3E50</color>
+    <color name="primary_cold">#253444</color>
+    <color name="primary_dark">#22303E</color>
+    <color name="primary_light">#4E6B7D</color>
+    <color name="primary_lightest">#E8F5E9</color>
+
+    <!-- Secondary Color Palette (Teal Theme - kept original) -->
+    <color name="secondary">#56718C</color>
+    <color name="secondary_dark">#44586C</color>
+
+    <!-- Utility Colors -->
+    <color name="background">#FFFFFF</color>
+    <color name="surface">#F8F9FA</color>
+    <color name="error">#F44336</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="nav_default">#2C3E50</color>
+    <color name="nav_selected">#2C3E50</color>
+</resources>
